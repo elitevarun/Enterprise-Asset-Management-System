@@ -10,10 +10,11 @@ public class Connector {
 		
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver");
-			con=DriverManager.getConnection("jdbc:mysql://localhost:3306/empapp","root","8055");
+			con=DriverManager.getConnection("jdbc:mysql://localhost:3306/enterprise_asset_management","root","8055");
 		} catch (ClassNotFoundException | SQLException e) {
 			
 			e.printStackTrace();
+			
 		}
 		return con;
 	}
